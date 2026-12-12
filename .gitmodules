@@ -24,3 +24,10 @@
 	path = submodules/logos-blockchain-module-x86-64-v2
 	url = https://github.com/marclawclaw/logos-blockchain-module-x86-64-v2.git
 	branch = main
+[submodule "submodules/logos-monero-wallet-core-module"]
+	path = submodules/logos-monero-wallet-core-module
+	url = https://github.com/marclawclaw/logos-monero-wallet-core-module
+	branch = main
+[submodule "submodules/logos-execution-zone-module"]
+	path = submodules/logos-execution-zone-module
+	url = https://github.com/logos-blockchain/logos-execution-zone-module
